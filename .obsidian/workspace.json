@@ -59,24 +59,15 @@
             "id": "4e0a16453d8240bb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Sem título.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "aFile": ".obsidian/appearance.json",
+                "bFile": ".obsidian/appearance.json",
+                "aRef": "HEAD",
+                "bRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Sem título"
+              "icon": "diff",
+              "title": "Diff: appearance.json  (Index)"
             }
           }
         ],
@@ -254,9 +245,11 @@
   },
   "active": "4e0a16453d8240bb",
   "lastOpenFiles": [
-    "teste ts.md",
-    "Sem título.md",
     "Conceitos para estudar.md",
+    "conflict-files-obsidian-git.md",
+    "Sem título.md",
+    "registro-de-viewers.md",
+    "teste ts.md",
     "ATC p2.md",
     "NyxOS/Minha configuration.nyx.md",
     "Angular/metodo-arrays/FILTER.md",
@@ -282,8 +275,6 @@
     "MCMP.md",
     "mcmp2",
     "Angular/metodo-arrays/MAP.md",
-    "git/Boas praticas de commit.md",
-    "Angular/Pai-filho.md",
     "Angular/Metodos de array.canvas",
     "ideas",
     "QA/Playright",
