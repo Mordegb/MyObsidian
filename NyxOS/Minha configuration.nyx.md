@@ -6,7 +6,7 @@ your system. Help is available in the configuration.nix(5) man page, on
 ## para atualizar: sudo nixos-rebuild switch
 
 Copie e cole no arquivo configuration.nix, tudo que esta a baixo.
-``` bash                                                                                   
+``` nyx                                                                                   
 { config, lib, pkgs, ... }:
 
 let
@@ -44,11 +44,12 @@ in
  # para fazer o loopyloop funcionar em quanto ta desatualizado
   programs.spicetify = {
     enable = true;
-    theme = spicetify-nix.packages.themes.hazy;
+    #theme = spicetify-nix.packages.themes.nord;
     enabledExtensions = with spicetify-nix.packages.extensions; [
       adblock
       hidePodcasts
       shuffle
+      fullAppDisplay
       # loopyLoop removido daqui — a versão empacotada tá quebrada
 	     (let
 	  loopyLoopFixed = pkgs.fetchFromGitHub {
@@ -68,11 +69,22 @@ in
 };
 
   # Use the GRUB 2 boot loader.
-  boot.loader.grub.enable = true;
-  boot.loader.grub.device = "/dev/sda";
-  boot.loader.grub.useOSProber = true;
   # Use provided UUIDs instead of blkid probing (required for btrfs subvolumes)
-  boot.loader.grub.fsIdentifier = "provided";
+  boot.loader.grub = {
+    enable = true;
+    device = "/dev/sda";
+    useOSProber = true;
+    fsIdentifier = "provided";
+    theme = pkgs.sleek-grub-theme.override {
+	  withStyle = "dark";
+	  withBanner = "NixOS do Cadu";
+	};
+  };
+
+  boot.loader.grub.gfxmodeBios = "1920x1080,auto"; # ajuste pra resolução da sua tela
+  
+  
+  
   powerManagement.cpuFreqGovernor = "performance";
 
   networking.hostName = "nixos"; # Define your hostname.
@@ -147,8 +159,8 @@ in
     #  thunderbird
     ];
   };
-
   programs.fish.enable = true;
+
 
   # Install firefox.
   programs.firefox.enable = true;
@@ -177,6 +189,15 @@ in
     pkgs.fastfetch
     pkgs.kitty
     pkgs.flutter
+    pkgs.android-tools
+    pkgs.pulseaudio
+    pkgs.pavucontrol
+    pkgs.jetbrains.webstorm
+    pkgs.legcord
+    pkgs.vicinae
+    pkgs.go
+    pkgs.sqlite
+    
 
     #///tudo aq pro neovim
     pkgs.neovim        # editor base
@@ -197,6 +218,21 @@ in
     pkgs.gnomeExtensions.quick-settings-tweaker
     pkgs.gnomeExtensions.desktop-cube
   ];
+  
+    # Vicinae: sobe o daemon junto com a sessão gráfica
+    #faz o vicinae iniciar junto do sistema
+  systemd.user.services.vicinae = {
+    description = "Vicinae launcher server";
+    wantedBy = [ "graphical-session.target" ];
+    partOf = [ "graphical-session.target" ];
+    after = [ "graphical-session.target" ];
+    path = [ "/run/current-system/sw" "/etc/profiles/per-user/cadu" ];
+    serviceConfig = {
+      ExecStart = "${pkgs.vicinae}/bin/vicinae server";
+      Restart = "on-failure";
+      RestartSec = 2;
+    };
+  };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.

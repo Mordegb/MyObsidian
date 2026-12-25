@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Angular/Content-Type e Accept.md",
+                "file": "Sem título.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,26 +28,40 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Content-Type e Accept"
+              "title": "Sem título"
             }
           },
           {
             "id": "4f280482029a679a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Conceitos para estudar.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Conceitos para estudar"
             }
           },
           {
-            "id": "e24c4c631675ab22",
+            "id": "4e0a16453d8240bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NyxOS/Minha configuration.nyx.md",
+                "file": "Sem título.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -62,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Minha configuration.nyx"
+              "title": "Sem título"
             }
           }
         ],
@@ -121,8 +135,7 @@
               "title": "Marcadores"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -232,7 +245,6 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "markdown-importer:Abrir importador Markdown": false,
       "bases:Criar nova base": true,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
@@ -240,10 +252,24 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0dbd3409db37cf7e",
+  "active": "4e0a16453d8240bb",
   "lastOpenFiles": [
-    "Angular/Content-Type e Accept.md",
+    "teste ts.md",
+    "Sem título.md",
+    "Conceitos para estudar.md",
+    "ATC p2.md",
     "NyxOS/Minha configuration.nyx.md",
+    "Angular/metodo-arrays/FILTER.md",
+    "imgs/Pasted image 20260202222757.png",
+    "Angular/oque é.md",
+    "Angular/metodo-arrays/EVERY.md",
+    "estrutura de dados/DA PRA LINKAR.canvas",
+    "n8n/Ideias de automação.md",
+    "n8n/MINHA API NASA.md",
+    "n8n/rodar o ngrok com n8n.md",
+    "Formas.md",
+    "Angular/Content-Type e Accept.md",
+    "React/Criar um projeto React.md",
     "Angular/coisas pra estudar em angular.md",
     "Angular/basic-comands.md",
     "AC/Conclusão.md",
@@ -252,26 +278,14 @@
     "AC/DATAS IMPORTANTES.md",
     "AC/assuntos para o trabalho.md",
     "AC/Aplicações praticas.md",
-    "Formas.md",
-    "Sem título.md",
-    "Conceitos para estudar.md",
     "mcmp2.md",
     "MCMP.md",
     "mcmp2",
-    "n8n/rodar o ngrok com n8n.md",
-    "n8n/MINHA API NASA.md",
-    "n8n/Ideias de automação.md",
     "Angular/metodo-arrays/MAP.md",
     "git/Boas praticas de commit.md",
     "Angular/Pai-filho.md",
     "Angular/Metodos de array.canvas",
-    "ideas/gerenciador de anotações.md",
     "ideas",
-    "fd.md",
-    "Angular/Pegar especifidades de json.md",
-    "Angular/service.md",
-    "Angular/pegar Input.md",
-    "git/Git commands for beginners.md",
     "QA/Playright",
     "QA",
     "imgs/Pasted image 20260701144239.png",
