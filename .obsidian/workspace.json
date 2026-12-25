@@ -54,24 +54,9 @@
               "icon": "lucide-file",
               "title": "Conceitos para estudar"
             }
-          },
-          {
-            "id": "4e0a16453d8240bb",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/appearance.json",
-                "bFile": ".obsidian/appearance.json",
-                "aRef": "HEAD",
-                "bRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: appearance.json  (Index)"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -243,7 +228,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4e0a16453d8240bb",
+  "active": "4f280482029a679a",
   "lastOpenFiles": [
     "Conceitos para estudar.md",
     "conflict-files-obsidian-git.md",
